@@ -31,7 +31,7 @@ jobs:
             --skip-git-repo-check \
             --ephemeral \
             --sandbox read-only \
-            -m gpt-5.6-sol \
+            -m gpt-6.1-sol \
             -c model_reasoning_effort="low" \
             "Reply only with OK."
 
