@@ -1,0 +1,15 @@
+# Local credentials and configuration
+.codex/
+auth.json
+chatgpt-auth.json
+.env
+.env.*
+!.env.example
+
+# Runtime state and logs
+.codex-warmup/
+*.log
+*.lock
+
+# Node
+node_modules/
