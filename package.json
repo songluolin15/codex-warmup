@@ -1,0 +1,13 @@
+{
+  "name": "codex-warmup",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A local, scheduled Codex CLI warmup helper",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "warmup": "node scripts/warmup.mjs",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
